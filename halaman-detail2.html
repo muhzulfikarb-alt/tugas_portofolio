@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>proyek dadakan tapi menang</title>
+	<link rel="stylesheet" href="css/bootstrap-grid.css" type="text/css">
+	<link rel="stylesheet" href="css/styles.css" type="text/css">
+	<link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+	<style>
+		.project-container {
+			background-color: white;
+			max-width: 1200px;
+			margin: 0 auto;
+			box-shadow: 0 0 30px rgba(0,0,0,0.1);
+		}
+		.full-width-image {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.breadcrumb {
+			padding: 20px;
+			background-color: #f8f9fa;
+			font-family: 'IBM Plex Mono', monospace;
+			font-size: 14px;
+		}
+		.breadcrumb a {
+			color: black;
+			text-decoration: none;
+		}
+		.breadcrumb a:hover {
+			text-decoration: underline;
+		}
+		.project-title {
+			position: absolute;
+			top: 50%;
+			left: 50%;
+			font-size: 40pt;
+			transform: translate(-50%, -50%);
+			color: white;
+			text-align: center;
+			text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+		}
+		.image-container {
+			position: relative;
+		}
+		
+		/* Slider Styles */
+		.project-slider {
+			position: relative;
+			width: 100%;
+			overflow: hidden;
+		}
+		.slider-container {
+			display: flex;
+			transition: transform 0.5s ease;
+			width: 300%;
+		}
+		.slider-slide {
+			width: 33.33%;
+			flex-shrink: 0;
+		}
+		.slider-slide img {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.slider-controls {
+			position: absolute;
+			bottom: 20px;
+			left: 50%;
+			transform: translateX(-50%);
+			display: flex;
+			gap: 10px;
+		}
+		.slider-dot {
+			width: 10px;
+			height: 10px;
+			background-color: rgba(255,255,255,0.5);
+			border-radius: 50%;
+			cursor: pointer;
+			transition: background-color 0.3s;
+		}
+		.slider-dot.active {
+			background-color: white;
+		}
+		
+		/* Slider Checkbox Hack */
+		.slider-toggle {
+			display: none;
+		}
+		#slide1:checked ~ .slider-container {
+			transform: translateX(0);
+		}
+		#slide2:checked ~ .slider-container {
+			transform: translateX(-33.33%);
+		}
+		#slide3:checked ~ .slider-container {
+			transform: translateX(-66.66%);
+		}
+	</style>
+</head>
+
+<body>
+	<nav>
+		<ul>
+			<li><a href="index.html#contact">contact</a></li>
+			<li>works</li>
+			<li>expertience</li>
+			<li class="empty"></li>
+			<li>behance</li>
+			<li><a href="https://www.instagram.com/mfkarzz_/" target="_blank">instagram</a></li>
+			<li><a href="https://github.com/muhzulfikarb-alt" target="blank">github</a></li>
+		</ul>
+	</nav>
+
+	<div class="project-container">
+		<div class="image-container">
+			<img src="img/detail2.jpg" class="full-width-image" alt="Dashboard App UX Design Project">
+			<h1 class="project-title">proyek dadakan<br>tapi menang</h1>
+		</div>
+		<div class="breadcrumb">
+			<a href="index.html">Home</a> / proyek dadakan tapi menang
+		</div>
+		<section class="project" style="padding-top: 50px;">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>awal proyek</h2>
+						<p>Awalnya, kami hanya iseng. Info lomba ini kami dapat dari guru yang berharap ada perwakilan sekolah. Dengan waktu yang sangat mepet—hanya tiga minggu sebelum deadline—dan ditambah fakta bahwa kami sedang libur, rasanya mustahil. <br>"Gila, cuma tiga minggu? Dan kita baru tahu sekarang? Sudah gitu lagi libur!" <br>Kami baru benar-benar bergerak seminggu sebelum pengumpulan. Tidak ada pilihan lain selain memanfaatkan sisa-sisa hari libur kami. Kami berkumpul, merancang storyboard, dan membagi tugas. Saya bertindak sebagai sutradara sekaligus editor, sementara dua teman saya fokus pada pengambilan gambar (kameramen) dan menjadi aktor utama yang menyampaikan pesan.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project blue">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Pekan Terakhir yang Penuh Keringat</h2>
+						<p>Proses pembuatannya benar-benar menguji. Kami berburu lokasi, mulai dari pasar tradisional hingga pantai, menunjukkan kontras antara sampah yang menumpuk dan solusi kreatif yang kami tawarkan, semua harus selesai dalam waktu singkat. Ada adegan yang harus diulang karena pencahayaan buruk, ada pula dialog yang harus direvisi agar pesannya tentang "Zero Plastik" benar-benar sampai. Kami tidur larut malam selama seminggu itu, hanya berbekal kopi dan semangat sisa liburan.<br>Tepat pada hari terakhir, video kami berhasil diunggah. Kami menghela napas, lega campur pasrah. Kami sudah memberikan yang terbaik dalam keterbatasan waktu. Apapun hasilnya, ini sudah jadi pengalaman yang berharga.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>🏆 Kejutan dari Papan Pengumuman</h2>
+						<p>Beberapa minggu kemudian, saat kami sudah kembali masuk sekolah, kabar mengejutkan itu datang. Sebuah surel resmi dari PT CPM mendarat di meja guru, dan nama tim kami tertera jelas sebagai Juara Pertama! Teriakan kami pecah di ruang guru. Kami tidak hanya menang, kami mengalahkan banyak tim SMA/SMK lain yang mungkin punya waktu persiapan lebih panjang.<br>Hadiah dari PT CPM terasa jauh lebih besar daripada sekadar piala atau uang. Kami diundang langsung ke lokasi perusahaan, khususnya ke wilayah tambang mereka—sebuah tempat yang biasanya tertutup untuk umum.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project blue">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>💎 Perjalanan ke Jantung Tambang</h2>
+						<p>Kunjungan ke PT CPM adalah pengalaman yang tak terlupakan. Kami berkeliling, melihat bagaimana operasi pertambangan skala besar dilakukan dengan standar keselamatan yang ketat. Kami diperlihatkan bagaimana perusahaan, yang notabene adalah industri berat, juga berkomitmen terhadap lingkungan. Kami melihat proses pengelolaan limbah, dan yang paling menarik, mendiskusikan implementasi program Zero Plastik di lingkungan kerja mereka sendiri.<br><br>Kami mendapat penjelasan langsung dari tim Environment perusahaan. Mereka mengapresiasi cara kami menyampaikan pesan Zero Plastik yang kreatif dan sederhana, dan itu membuat kami merasa bangga. Kami tidak hanya menciptakan video, tapi kami berhasil memberikan inspirasi.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+        <section class="project">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>pengalaman yang berharga</h2>
+						<p>Pengalaman berharga itu mengajarkan kami dua hal:</p>
+                        <ul>
+                            <ol>Keterbatasan bukanlah alasan. Tekanan waktu justru memaksa kami berpikir lebih cepat dan bekerja lebih efisien.</ol>
+                            <ol>Karya kecil bisa berdampak besar. Video Zero Plastik yang kami buat dengan keringat di masa liburan itu, ternyata mampu membuka pintu dan memberikan kami pengetahuan baru tentang dunia industri dan komitmen lingkungan.</ol>
+                        </ul>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Project Gallery</h2>
+						<div class="project-slider">
+							<input type="radio" name="slider" id="slide1" class="slider-toggle" checked>
+							<input type="radio" name="slider" id="slide2" class="slider-toggle">
+							<input type="radio" name="slider" id="slide3" class="slider-toggle">
+							
+							<div class="slider-container">
+								<div class="slider-slide">
+									<img src="img/detail2.jpg" alt="cpm1">
+								</div>
+								<div class="slider-slide">
+									<img src="img/detail2.2.jpg" alt="cpm2">
+								</div>
+								<div class="slider-slide">
+									<img src="img/detail2.3.jpg" alt="cpm3">
+								</div>
+							</div>
+							
+							<div class="slider-controls">
+								<label for="slide1" class="slider-dot"></label>
+								<label for="slide2" class="slider-dot"></label>
+								<label for="slide3" class="slider-dot"></label>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+	</div>
+
+	<footer id="contact">
+			<h2>any questions?<br>
+				find me here <br>muhzulfikarbustamin@gmail.com</h2>
+				<p>designed & developed by Muh Zulfikar B 2025</p>
+			</footer>
+	</body>
+	</html>

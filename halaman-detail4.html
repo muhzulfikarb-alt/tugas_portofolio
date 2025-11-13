@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>berawal dari introvert menjadi mc percaya diri</title>
+	<link rel="stylesheet" href="css/bootstrap-grid.css" type="text/css">
+	<link rel="stylesheet" href="css/styles.css" type="text/css">
+	<link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+	<style>
+		.project-container {
+			background-color: white;
+			max-width: 1200px;
+			margin: 0 auto;
+			box-shadow: 0 0 30px rgba(0,0,0,0.1);
+		}
+		.full-width-image {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.breadcrumb {
+			padding: 20px;
+			background-color: #f8f9fa;
+			font-family: 'IBM Plex Mono', monospace;
+			font-size: 14px;
+		}
+		.breadcrumb a {
+			color: black;
+			text-decoration: none;
+		}
+		.breadcrumb a:hover {
+			text-decoration: underline;
+		}
+		.project-title {
+			position: absolute;
+			top: 50%;
+			left: 50%;
+			font-size: 40pt;
+			transform: translate(-50%, -50%);
+			color: white;
+			text-align: center;
+			text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+		}
+		.image-container {
+			position: relative;
+		}
+		
+		/* Slider Styles */
+		.project-slider {
+			position: relative;
+			width: 100%;
+			overflow: hidden;
+		}
+		.slider-container {
+			display: flex;
+			transition: transform 0.5s ease;
+			width: 300%;
+		}
+		.slider-slide {
+			width: 33.33%;
+			flex-shrink: 0;
+		}
+		.slider-slide img {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.slider-controls {
+			position: absolute;
+			bottom: 20px;
+			left: 50%;
+			transform: translateX(-50%);
+			display: flex;
+			gap: 10px;
+		}
+		.slider-dot {
+			width: 10px;
+			height: 10px;
+			background-color: rgba(255,255,255,0.5);
+			border-radius: 50%;
+			cursor: pointer;
+			transition: background-color 0.3s;
+		}
+		.slider-dot.active {
+			background-color: white;
+		}
+		
+		/* Slider Checkbox Hack */
+		.slider-toggle {
+			display: none;
+		}
+		#slide1:checked ~ .slider-container {
+			transform: translateX(0);
+		}
+		#slide2:checked ~ .slider-container {
+			transform: translateX(-33.33%);
+		}
+		#slide3:checked ~ .slider-container {
+			transform: translateX(-66.66%);
+		}
+	</style>
+</head>
+
+<body>
+	<nav>
+		<ul>
+			<li><a href="index.html#contact">contact</a></li>
+			<li>works</li>
+			<li>expertience</li>
+			<li class="empty"></li>
+			<li>behance</li>
+			<li><a href="https://www.instagram.com/mfkarzz_/" target="_blank">instagram</a></li>
+			<li><a href="" target="blank">github</a></li>
+		</ul>
+	</nav>
+
+	<div class="project-container">
+		<div class="image-container">
+			<img src="img/detail4.jpg" class="full-width-image" alt="Dashboard App UX Design Project">
+			<h1 class="project-title">berawal dari introvert<br>menjadi mc percaya diri</h1>
+		</div>
+		<div class="breadcrumb">
+			<a href="index.html">Home</a> / berawal dari introvert menjadi mc percaya diri
+		</div>
+		<section class="project" style="padding-top: 50px;">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>🤫 Awal yang Penuh Ketakutan</h2>
+						<p>Ketakutan ini menjebak saya dalam zona nyaman. Saya selalu memilih posisi di belakang layar dalam setiap kegiatan, menjadi anggota tim logistik, atau hanya admin yang mengurus dokumen—asal tidak perlu memegang mikrofon.<br><br>Titik balik itu datang saat saya berada di [Sebutkan tempat: Organisasi kampus, komunitas, atau tempat kerja awal]. Ada sebuah acara kecil yang kekurangan tenaga MC. Secara kebetulan, senior saya berkata, "Kamu yang paling rapi bicaranya saat rapat. Coba saja, acaranya kecil kok."<br><br>Jantung saya berdetak lebih cepat. Ini adalah kesempatan yang selalu saya hindari. Namun, kali ini, ada dorongan aneh—dorongan untuk melawan rasa takut yang telah lama menguasai.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project blue">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>🪜 Langkah Kecil yang Berat</h2>
+						<p>Tampilan pertama saya sebagai MC adalah bencana yang lucu.<br><br>Saya tidak lancar. Saya salah menyebut nama beberapa tamu penting. Saya sering berhenti sejenak untuk mengingat urutan acara di kartu kecil yang saya pegang erat-erat. Mikrofon terasa berat, dan mata audiens serasa menembus. Setelah acara selesai, saya merasa gagal dan ingin segera melupakan insiden itu.<br><br>Namun, alih-alih mengejek, beberapa teman dan senior saya justru memberikan masukan konstruktif.<br><br>"Jangan fokus pada kesalahan yang sudah terjadi. Fokus pada bagaimana kamu bisa memperbaiki tempo bicara dan kontak mata di acara berikutnya." <br><br>Masukan ini mengubah perspektif saya. Saya menyadari bahwa kunci bukan pada menjadi sempurna, tetapi pada kemauan untuk terus mencoba dan belajar.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>🎙️ Perjuangan di Balik Layar</h2>
+						<p>Sejak saat itu, saya menjadikan MC sebagai tantangan pribadi. Saya mulai mengambil langkah-langkah nyata:</p>
+						<ul>
+							<li>Latihan Mandiri: Saya merekam suara sendiri saat membaca naskah, mendengarkan kembali untuk mengoreksi intonasi.</li>
+							<li>Menonton Para Ahli: Saya mempelajari teknik para MC profesional, mulai dari cara mereka mengatur napas, improvisasi, hingga body language.</li>
+							<li>Memburu Jam Terbang: Saya menawarkan diri menjadi MC di acara-acara kecil, seperti ulang tahun teman, pertemuan komunitas, hingga briefing internal.</li>
+						</ul>
+						<p>Setiap penampilan adalah ujian. Awalnya, saya masih harus membawa catatan tebal. Kemudian, catatan itu menipis menjadi kartu kecil. Sekarang, untuk acara tertentu, saya bisa tampil nyaris tanpa teks, mengandalkan kerangka acara di kepala.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project blue">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>✨ Menemukan Kenikmatan Panggung</h2>
+						<p>Yang paling berharga dari perjalanan ini adalah penemuan bahwa suara saya memiliki kekuatan. Bukan hanya menyampaikan informasi, tetapi juga mengatur suasana, menghubungkan pembicara dengan audiens, dan menjaga energi seluruh acara.<br><br>Kisah ini adalah pengingat bagi saya—dan mungkin bagi siapa pun yang bersembunyi di belakang—bahwa ketakutan terbesar kita seringkali adalah pintu menuju kemampuan terbesar kita. Saya yang dulunya bahkan takut mengucapkan "Halo" di depan publik, kini berdiri tegak, memegang mikrofon, dan dengan bangga memimpin jalannya acara.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Project Gallery</h2>
+						<div class="project-slider">
+							<input type="radio" name="slider" id="slide1" class="slider-toggle" checked>
+							<input type="radio" name="slider" id="slide2" class="slider-toggle">
+							<input type="radio" name="slider" id="slide3" class="slider-toggle">
+							
+							<div class="slider-container">
+								<div class="slider-slide">
+									<img src="img/detail4.jpg" alt="MC1">
+								</div>
+								<div class="slider-slide">
+									<img src="img/detail4.2.jpg" alt="MC2">
+								</div>
+								<div class="slider-slide">
+									<img src="./img/dashboard-app4.jpg" alt="MC3">
+								</div>
+							</div>
+							
+							<div class="slider-controls">
+								<label for="slide1" class="slider-dot"></label>
+								<label for="slide2" class="slider-dot"></label>
+								<label for="slide3" class="slider-dot"></label>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+	</div>
+
+	<footer id="contact">
+			<h2>any questions?<br>
+				find me here <br>muhzulfikarbustamin@gmail.com</h2>
+				<p>designed & developed by Muh Zulfikar B 2025</p>
+			</footer>
+	</body>
+	</html>
